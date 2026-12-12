@@ -4,7 +4,7 @@ excerpt: 30 दिसंबर को लखनऊ में होगी ‘स
 category: uttar-pradesh
 author: namit-bhati
 date: 2026-12-11T17:24:00Z
-cover: IMG_2111.webp
+cover: IMG_2190.webp
 cover_alt: ''
 cover_caption: ''
 photos: []
